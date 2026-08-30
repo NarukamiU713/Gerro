@@ -1,6 +1,0 @@
-build/
-*.o
-*.a
-*.exe
-cmake-build-*/
-.vscode/
