@@ -15,5 +15,6 @@ dist/
 # 系统文件
 .DS_Store
 
+# 私有文档
 INTERVIEW.md
 DEMO.md
